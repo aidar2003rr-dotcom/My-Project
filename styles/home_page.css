@@ -1,0 +1,71 @@
+.hero-main{
+    background-image: url(../images/07edb091bb329145ee3f3f01476adb40acc6457b.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+    position: relative;
+
+}
+h1, p{
+    color: white;
+}
+h1 {
+    font-size: 45px;
+}
+p {
+    font-size: 25px;
+}
+.btn-trailer{
+    display: inline-block;
+    text-decoration: none;
+    padding: 15px 40px;
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+    border-radius: 5px;
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    font-weight: bold;
+    transition: all 0.4s ease;
+}
+.btn-trailer:hover{
+    background-color: #fff;
+    color: black;
+}
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+            to right,
+            rgba(0, 0, 0, 0.8) 0%,    /* Слева почти черный (80%) */
+            rgba(0, 0, 0, 0.6) 20%,   /* К середине затухает до 40% */
+            rgba(0, 0, 0, 0) 100% );    /* Справа полностью прозрачный */
+    z-index: 1;
+}
+.hero-container{
+    width: 600px;
+    position: relative;
+    z-index: 2;
+    text-align: left;
+    padding-left: 80px;
+    padding-top: 110px;
+}
+.hero-container img {
+    width: 160px;
+    height: 140px;
+    gap: 78px;
+}
+.gtaVlogo {
+    padding-left: 25px;
+}
+.hero-buttons{
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+

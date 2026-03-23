@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000;
+    overflow-x: hidden;
+}
+
+
+.gta-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    font-family: 'Roboto', sans-serif;
+
+}
+
+.logo img {
+    height: 70px;
+    transition: transform 0.3s;
+}
+
+.logo img:hover {
+    transform: scale(1.4); /* Логотип немного увеличится при наведении */
+}
+
+.nav-menu ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: white;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 1px;
+    display: inline-block;
+    transition: color 0.3s, transform 0.3s;
+
+}
+
+.nav-menu a:hover, .nav-menu a.active {
+    color: #538a1b;
+    transform: scale(1.15);
+}
+
+.wanted-level {
+    display: flex;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.star {
+    font-size: 28px;
+    color: #333;
+    line-height: 1;
+    text-shadow: 1px 1px 0px #000;
+}
+.star:hover{
+    transform: scale(1.56);
+    transition: 0.1s;
+    color: #555;
+}
+
+.star.active {
+    color: #f1c40f;
+    filter: drop-shadow(0 0 5px #f1c40f);
+    transform: scale(1.20);
+}
+@keyframes blink {
+    0% { opacity: 1; }
+    50% { opacity: 0.1; }
+    100% { opacity: 1; }
+}
+.flashing {
+    animation: blink 0.3s 3
+}
+
+@keyframes pulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.6; }
+    100% { opacity: 1; }
+}
+
