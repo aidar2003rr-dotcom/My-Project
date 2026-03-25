@@ -1,3 +1,6 @@
+body{
+    background-color: #0e0e0e;
+}
 .hero-main{
     background-image: url(../images/07edb091bb329145ee3f3f01476adb40acc6457b.jpg);
     background-size: cover;
@@ -8,11 +11,23 @@
     position: relative;
 
 }
-h1, p{
+section{
+    width: 1500px;
+    margin: 0 auto;
+}
+h1, p, span, h2{
     color: white;
 }
 h1 {
-    font-size: 45px;
+    font-size: 52px;
+}
+h2 {
+    margin-bottom: 27px;
+    font-size: 50px;
+}
+h3 {
+    color: white;
+    font-size: 34px;
 }
 p {
     font-size: 25px;
@@ -25,7 +40,6 @@ p {
     border: 2px solid white;
     color: white;
     border-radius: 5px;
-    font-family: 'Oswald', sans-serif;
     text-transform: uppercase;
     font-weight: bold;
     transition: all 0.4s ease;
@@ -42,9 +56,9 @@ p {
     height: 100%;
     background: linear-gradient(
             to right,
-            rgba(0, 0, 0, 0.8) 0%,    /* Слева почти черный (80%) */
-            rgba(0, 0, 0, 0.6) 20%,   /* К середине затухает до 40% */
-            rgba(0, 0, 0, 0) 100% );    /* Справа полностью прозрачный */
+            rgba(0, 0, 0, 0.8) 0%,
+            rgba(0, 0, 0, 0.6) 20%,
+            rgba(0, 0, 0, 0) 100% );
     z-index: 1;
 }
 .hero-container{
@@ -69,3 +83,134 @@ p {
     margin-top: 25px;
 }
 
+/*SECTION WELCOME*/
+
+.welcome--wrapper{
+    background-image: url(../images/welcomeLA.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.welcome--right{
+    width: 700px;
+
+}
+.welcome--right img {
+    width: 150px;
+    height: 150px;
+    transition: transform 0.3s;
+}
+.welcome--right img:hover{
+    transform: scale(1.4);
+}
+.welcome--left img{
+    width: 770px;
+    height: 650px;
+}
+.welcome--container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 150px;
+
+}
+.description{
+    font-size: 22px;
+    line-height: 1.6;
+    margin-bottom: 27px;
+}
+.online--left img{
+    width: 150px;
+    height: 150px;
+    transition: transform 0.3s;
+}
+.online--left{
+    width: 700px;
+    flex-shrink: 0;
+}
+.online--container{
+    padding: 180px 60px;
+    display: flex;
+    justify-content: center;
+}
+.online--left img:hover{
+    transform: scale(1.4);
+}
+.online--right img{
+    width: 770px;
+    height: 650px;
+}
+.game--info{
+    display: flex;
+    gap: 40px;
+    padding: 65px 80px;
+    align-items: center;
+}
+.game--description{
+    width: 700px;
+}
+.game--img img{
+    width: 600px;
+    height: 350px;
+}
+.game--info:nth-of-type(even){
+    flex-direction: row-reverse;
+}
+.game--img:nth-of-type(even) {
+    order: -1;
+}
+
+/*FOOTER*/
+
+:root {
+    --neon-color: #e754b0;
+}
+
+.neon--text {
+    color: #fff;
+    font-size: 32px;
+    text-transform: uppercase;
+    text-shadow:
+            0 0 5px #fff,
+            0 0 10px #fff,
+            0 0 20px var(--neon-color),
+            0 0 40px var(--neon-color),
+            0 0 60px var(--neon-color);
+    margin-bottom: 20px;
+}
+.footer--section {
+    background-color: #2c2e35;
+    padding: 30px 0;
+    width: 100%;
+}
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #2c2e35;
+}
+
+.social--icons {
+    display: flex;
+    gap: 20px;
+}
+
+.social--icons img {
+    width: 40px;
+    height: auto;
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+
+.social--icons img:hover {
+    transform: scale(1.2);
+
+    filter: drop-shadow(0 0 10px var(--neon-color));
+}
+
+
+.footer img {
+    width: 45px;
+    height: 45px;
+}

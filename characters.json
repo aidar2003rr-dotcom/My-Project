@@ -1,0 +1,143 @@
+[
+  {
+    "name": "Франклин Клинтон",
+    "family": "Клинтоны",
+    "status": "Жив",
+    "age": 25,
+    "image": "https://upload.wikimedia.org/wikipedia/ru/a/a4/Franklin_Clinton_Face.png",
+    "description": "Профессиональный угонщик и грабитель из Лос-Сантоса."
+  },
+  {
+    "name": "Майкл Де Санта",
+    "family": "Де Санта",
+    "status": "Жив",
+    "age": 48,
+    "image": "https://abrakadabra.fun/uploads/posts/2022-01/1642288966_1-abrakadabra-fun-p-maikl-de-santa-2.jpg",
+    "description": "Бывший грабитель банков под защитой свидетелей."
+  },
+  {
+    "name": "Тревор Филипс",
+    "family": "Нет",
+    "status": "Жив",
+    "age": 40,
+    "image": "https://citaty.info/files/characters/83017.png",
+    "description": "Непредсказуемый психопат и старый подельник Майкла."
+  },
+  {
+    "name": "Лестер Крест",
+    "family": "Нет",
+    "status": "Жив",
+    "age": 47,
+    "image": "https://i.redd.it/n9iatajqk9hb1.jpg",
+    "description": "Страдает дегенеративным заболеванием, передвигается на инвалидной коляске или с тростью. Обладает гениальным интеллектом."
+  },
+  {
+    "name": "Ламар Дэвис",
+    "family": "Нет",
+    "status": "Жив",
+    "age": 28,
+    "image": "https://gtals.ru/wp-content/uploads/2015/08/gta5_lamar_davis_screen-1.jpg",
+    "description": "Эксцентричный, часто втягивает друзей в неприятности, член банды Families."
+  },
+  {
+  "name": "Аманда Де Санта",
+  "family": "Де Санта (жена Майкла)",
+  "status": "Жива",
+  "age": 43,
+  "image": "https://gtwfilesie.grandtheftwiki.com/AmandaDeSanta-GTAV.jpg",
+  "description": "Жена Майкла, бывшая стриптизерша. Увлекается йогой и теннисом (часто с молодыми тренерами). У неё очень бурные отношения с мужем, но в глубине души она предана семье."
+},
+  {
+    "name": "Джимми Де Санта",
+    "family": "Сын Майкла",
+    "status": "Жив",
+    "age": 20,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_gXSy-2ap__VRL03v-adXSLboUmKc54CVug&s",
+    "description": "Типичный «трудный подросток», который целыми днями играет в видеоигры и ругается с отцом. Часто становится причиной комичных ситуаций."
+  },
+  {
+    "name": "Трейси Де Санта",
+    "family": "Дочь Майкла",
+    "status": "Жива",
+    "age": 21,
+    "image": "https://cdn.polyspeak.ai/speakmaster/81f850ae06fe02b9ce6240c01de4406b.webp",
+    "description": "Дочь Майкла, которая отчаянно хочет стать знаменитой. Она постоянно участвует в кастингах (например, в шоу «Stuck on You» или «Fame or Shame») и конфликтует с семьей."
+  },
+  {
+    "name": "Дэвин Уэстон",
+    "family": "Нет",
+    "status": "Мертв (в каноничной концовке)",
+    "age": 51,
+    "image": "https://news.store.rambler.ru/img/d3d5b2173ba923fa52e9388cb08d17db?img-1-resize=width%3A1280%2Cheight%3A1280%2Cfit%3Acover&img-format=auto",
+    "description": "Миллиардер-инвестор, нарцисс и безжалостный бизнесмен. Использует главных героев в своих целях, а затем пытается их устранить."
+  },
+  {
+    "name": "Стив Хейнс",
+    "family": "Нет",
+    "status": "Мертв",
+    "age": 38,
+    "image": "https://64.media.tumblr.com/73da9c779b2cca50412b1ef27ba2d921/b1215d0e4cfcbc4b-0b/s512x512u_c1/86b6e3006bd3030f51acc29a5c571e00856c337b.jpg",
+    "description": "Агент ФРБ (FIB) - Коррумпированный агент, звезда собственного телешоу. Заставляет Майкла и компанию выполнять грязную работу для устранения своих конкурентов."
+  },
+  {
+    "name": "Вэй Чэн",
+    "family": "сын Тао Чэн (криминального авторитета)",
+    "status": "Мертв",
+    "age": 30,
+    "image": "https://gtals.ru/wp-content/uploads/2016/05/gta5_tao_cheng_screen-1.jpg",
+    "description": "Глава китайского криминального синдиката. Пытается наладить бизнес в округе Блейн, что приводит к кровавой войне с Тревором.\n"
+  },
+  {
+    "name": "Кайл Чавис",
+    "family": "Нет",
+    "status": "Жив (сбежал)",
+    "age": 28,
+    "image": "https://lh5.googleusercontent.com/my2xdAUZMVEAAdgxJUMURLXAKa-gDat9kttVx5isYsk3ibu011hfsZ4nmPxHITEZCRHVxBa1tsQAHUhsLGHpyqLYfIhw_rsZXCHuVvqmmNwTiFVGPyQ1ewfKEmiEYknoumgR-jKuqL5vm5jeJ8VhRcA",
+    "description": "Самоуверенный тренер по теннису Аманды. Именно из-за его интрижки с женой Майкла начинается вся заваруха: Майкл застает их вместе, пускается в погоню и по ошибке разрушает особняк мексиканского мафиози Мартина Мадрасо."
+  },
+  {
+    "name": "Мартин Мадрасо",
+    "family": "Мадрасо (жена Патриция)",
+    "status": "Жив",
+    "age": 55,
+    "image": "https://gtals.ru/wp-content/uploads/2015/08/gta5_martin_madrazo_list.jpg",
+    "description": "Глава мексиканского наркокартеля. Именно его элитный особняк Майкл и Франклин по ошибке разрушают в погоне за тренером по теннису. Чтобы выплатить ему долг в 2.5 миллиона долларов, Майкл вынужден вернуться к ограблениям."
+  },
+  {
+    "name": "Патриция Мадрасо",
+    "family": "Мадрасо (жена Мартина)",
+    "status": "Жива",
+    "age": 57,
+    "image": "https://gtals.ru/wp-content/uploads/2015/08/gta5_patricia_madrazo_list.jpg",
+    "description": "Многострадальная жена Мартина. Была похищена Тревором в качестве компенсации за неоплаченный долг. Несмотря на это, она проявила доброту к Тревору, и между ними возникла странная, но искренняя симпатия."
+  },
+  {
+    "name": "Беверли Фелтон",
+    "family": "Нет",
+    "status": "Жив / Мертв (зависит от игрока)",
+    "age": 32,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRar8lcQL8g3n_6HWxx0zMMqOqKdVYk0Jvzmw&s",
+    "description": "Одержимый папарацци из Лос-Сантоса. Он нанимает Франклина, чтобы тот помогал ему делать скандальные снимки знаменитостей в самых неловких ситуациях. Считает себя «художником», хотя на самом деле просто охотник за хайпом."
+  },
+  {
+    "name": "Дениз Клинтон",
+    "family": "Клинтон (тетя Франклина)",
+    "status": "Жива",
+    "age": 45,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3iAAqJkUvmpQGx3Gw6MEQhSGnHTYwKBWu2A&s",
+    "description": "Тетя Франклина, с которой он делит дом в начале игры. Она помешана на феминизме и «духовных прогулках» с подругами. Постоянно пилит Франклина за то, что он «недостаточно мужественный» и не помогает ей по дому."
+  },
+  {
+    "name": "Таниша Джексон",
+    "family": "Вышла замуж за другого",
+    "status": "Жива",
+    "age": 25,
+    "image": "https://gtwfilesie.grandtheftwiki.com/TanishaJackson-GTAV.jpg",
+    "description": "Бывшая девушка Франклина. Она бросила его, потому что не хотела жить жизнью бандита и терять близких в уличных войнах. Именно она в конце игры просит Франклина спасти Ламара, что показывает — ей всё еще не плевать на старых друзей."
+  }
+
+
+
+
+
+]

@@ -30,7 +30,7 @@ body {
 }
 
 .logo img:hover {
-    transform: scale(1.4); /* Логотип немного увеличится при наведении */
+    transform: scale(1.4);
 }
 
 .nav-menu ul {

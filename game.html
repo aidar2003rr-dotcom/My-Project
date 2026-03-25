@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Игра</title>
+    <link rel="stylesheet" href="./styles/game.css">
+    <link rel="stylesheet" href="./styles/header.css">
+</head>
+<body>
+<header class="gta-header">
+    <div class="logo">
+
+        <img src="images/4d580d34037dd454c9fa2bd4c02e5d7a.svg" alt="GTA V Logo">
+    </div>
+
+    <nav class="nav-menu">
+        <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="characters.html">Персонажи</a></li>
+            <li><a href="transport.html">Транспорт</a></li>
+            <li><a href="game.html">Игра</a></li>
+        </ul>
+    </nav>
+
+    <div class="wanted-level">
+        <span class="star active" data-index="1">★</span>
+        <span class="star active" data-index="2">★</span>
+        <span class="star active" data-index="3">★</span>
+        <span class="star" data-index="4">★</span>
+        <span class="star" data-index="5">★</span>
+    </div>
+
+</header>
+
+<div id="game-container">
+    <div id="score">SCORE: 0</div>
+    <canvas id="dinoCanvas" width="800" height="200"></canvas>
+    <div id="wasted">WASTED</div>
+    <button id="start-btn">ПРЫГНУТЬ (Space)</button>
+</div>
+<audio id="death-sound" src="./audio/sound-wasted-spent-in-gta-5-or-the-sound-of-death.mp3"></audio>
+
+
+
+</body>
+<script src="./JS/game.js"></script>
+</html>

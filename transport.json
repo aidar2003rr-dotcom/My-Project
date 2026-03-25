@@ -1,0 +1,251 @@
+[
+    {
+      "id": "oppressor2",
+      "name": "Pegassi Oppressor Mk II",
+      "category": "Warstock",
+      "type": "Hoverbike",
+      "price": 8000000,
+      "feature": "Летающий мотоцикл, идеален для гринда и самообороны.",
+      "image": "https://i.ytimg.com/vi/Xt0aj8c0XgY/maxresdefault.jpg"
+    },
+    {
+      "id": "toreador",
+      "name": "Pegassi Toreador",
+      "category": "Warstock",
+      "type": "Amphibious/Sports",
+      "price": 4250000,
+      "feature": "Бесконечные ракеты, буст и режим подводной лодки.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlISwMiFlXUAM4XKQMtJirnUNNIUq1ZbUcwA&s"
+    },
+    {
+      "id": "raiju",
+      "name": "Mammoth Raiju",
+      "category": "Warstock",
+      "type": "Plane (VTOL)",
+      "price": 6855000,
+      "feature": "Самый быстрый истребитель-невидимка с вертикальным взлетом.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0iNEesEtRE1IcwsaBuzooBgmRH2kOxEDlow&s"
+
+    },
+    {
+      "id": "deluxo",
+      "name": "Imponte Deluxo",
+      "category": "Warstock",
+      "type": "Sports/Flyer",
+      "price": 5750000,
+      "feature": "Машина из 'Назад в будущее', умеет летать и стрелять.",
+      "image": "https://preview.redd.it/so-whos-ready-for-the-deluxo-mkii-v0-nkuh0ubz71kc1.jpeg?width=1080&crop=smart&auto=webp&s=69f954ca5bd2bd06816c81765027a835d8913b49"
+
+    },
+    {
+      "id": "nightshark",
+      "name": "HVY Nightshark",
+      "category": "Warstock",
+      "type": "Off-Road (Armored)",
+      "price": 1245000,
+      "feature": "Выдерживает 27 ракет, лучший выбор для защиты в сессии.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRezgsVR9tFnCk6QwFvy7RZIOsZL-HPkc5Q6g&s"
+
+    },
+    {
+      "id": "sparrow",
+      "name": "Sparrow",
+      "category": "Warstock",
+      "type": "Helicopter",
+      "price": 1815000,
+      "feature": "Быстрый спавн прямо под боком через меню Косатки.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSg6f7t-3GK6pk-ljAFmbZo22yYMFpONwQdQA&s"
+
+    },
+    {
+      "id": "pariah",
+      "name": "Ocelot Pariah",
+      "category": "Legendary Motorsport",
+      "type": "Sports",
+      "price": 1420000,
+      "feature": "Один из самых быстрых спорткаров по максимальной скорости.",
+      "image": "https://i.ytimg.com/vi/ZgGk-HFi9bI/maxresdefault.jpg"
+
+    },
+    {
+      "id": "italigto",
+      "name": "Grotti Itali GTO",
+      "category": "Legendary Motorsport",
+      "type": "Sports",
+      "price": 1965000,
+      "feature": "Бешеное ускорение, фаворит в городских гонках.",
+      "image": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/fd022e9d-8c1a-4f62-9908-0e571711aae2/dcvlyst-f60dbc4d-b123-429f-bbcf-60518f9b21b5.jpg/v1/fill/w_1192,h_670,q_70,strp/grotti_itali_gto__ferrari_812_superfast__by_remyras_dcvlyst-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9OTAwIiwicGF0aCI6Ii9mL2ZkMDIyZTlkLThjMWEtNGY2Mi05OTA4LTBlNTcxNzExYWFlMi9kY3ZseXN0LWY2MGRiYzRkLWIxMjMtNDI5Zi1iYmNmLTYwNTE4ZjliMjFiNS5qcGciLCJ3aWR0aCI6Ijw9MTYwMCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.QLMqB9u7nY7lUO3c7lO8ePCgVKRhij80-Z4mOCKTm3I"
+
+    },
+    {
+      "id": "buffalo_stx",
+      "name": "Bravado Buffalo STX",
+      "category": "Southern San Andreas",
+      "type": "Muscle (Imani Tech)",
+      "price": 2150000,
+      "feature": "Броня и защита от наведения ракет (Imani Tech).",
+      "image": "https://ftw.usatoday.com/gcdn/authoring/images/smg/2025/03/04/SFTW/81416593007-90-1353116.jpeg?crop=1089,612,x63,y0&width=660&height=371&format=pjpg&auto=webp"
+
+    },
+    {
+      "id": "krieger",
+      "name": "Benefactor Krieger",
+      "category": "Legendary Motorsport",
+      "type": "Super",
+      "price": 2875000,
+      "feature": "Полный привод и идеальная управляемость в классе суперкаров.",
+      "image": "https://files.libertycity.ru/download/gta5_remakes/thumbs/2024-03/benefactor-krieger-type-ii_1711402021_196571.webp"
+
+    },
+    {
+      "id": "emerus",
+      "name": "Progen Emerus",
+      "category": "Legendary Motorsport",
+      "type": "Super",
+      "price": 2750000,
+      "feature": "Лучшее время круга для опытных водителей.",
+      "image": "https://preview.redd.it/the-progen-emerus-is-awesome-my-favorite-supercar-since-the-v0-1cwdev8ao8d41.jpg?auto=webp&s=fceb1980931bb795b4cdb01b4150cf46db24b6fe"
+
+    },
+    {
+      "id": "calico",
+      "name": "Karin Calico GTF",
+      "category": "Southern San Andreas",
+      "type": "Sports (Tuners)",
+      "price": 1995000,
+      "feature": "Невероятный старт с места и управляемость в дрифте.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ92Moqd0q4RMRFZ74MA81oQ_em4klXQhBekA&s"
+
+    },
+    {
+      "id": "deveste",
+      "name": "Principe Deveste Eight",
+      "category": "Legendary Motorsport",
+      "type": "Super",
+      "price": 1795000,
+      "feature": "Футуристичный дизайн и огромная скорость на прямых.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzEnnv830ZIRBTvPf-EnELjnjiPE6UkwJ-YQ&s"
+
+    },
+    {
+      "id": "ignus_w",
+      "name": "Pegassi Weaponized Ignus",
+      "category": "Warstock (E&E)",
+      "type": "Super",
+      "price": 4500000,
+      "feature": "Суперкар с пулеметом и защитой от ракет.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw5ZV4HEEjShJHVbZLTh5XFG4BAT3hYH-rOg&s"
+
+    },
+    {
+      "id": "weevil_c",
+      "name": "BF Weevil Custom",
+      "category": "Benny's",
+      "type": "Muscle",
+      "price": 980000,
+      "feature": "Самая высокая максимальная скорость среди наземных авто.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWGtSHXh8Yc6sASGsTZNMm6FVvAgayXwGKUA&s"
+
+    },
+    {
+      "id": "lm87",
+      "name": "Benefactor LM87",
+      "category": "Legendary Motorsport",
+      "type": "Super",
+      "price": 2915000,
+      "feature": "Гоночный прототип с огромной прижимной силой.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1UirLvJagPcy3H8jt5OCW-oGgC37m-W6CdQ&s"
+
+    },
+    {
+      "id": "interceptor",
+      "name": "Bravado Gauntlet Interceptor",
+      "category": "Warstock",
+      "type": "Emergency",
+      "price": 5420000,
+      "feature": "Полицейский маслкар для ролеплея и спецмиссий.",
+      "image": "https://i.pinimg.com/736x/d4/a2/9c/d4a29ceb39bb519e00286e0fe917aae3.jpg"
+
+    },
+    {
+      "id": "akula",
+      "name": "Akula",
+      "category": "Warstock",
+      "type": "Helicopter (Stealth)",
+      "price": 4500000,
+      "feature": "Скрывает игрока и груз с радара в режиме скрытности.",
+      "image": "https://i.ytimg.com/vi/f0MvTxVFR5c/maxresdefault.jpg"
+
+    },
+    {
+      "id": "virtue",
+      "name": "Ocelot Virtue",
+      "category": "Legendary Motorsport",
+      "type": "Super (Electric)",
+      "price": 2980000,
+      "feature": "Электрокар с Imani Tech. Можно получить бесплатно за миссии.",
+      "image": "https://i.redd.it/vvg0luzhr0db1.jpg"
+
+    },
+    {
+      "id": "insurgent_pc",
+      "name": "Insurgent Pick-up Custom",
+      "category": "Warstock",
+      "type": "Off-Road (Armored)",
+      "price": 1550000,
+      "feature": "Бронированный грузовик с пулеметом для всей команды.",
+      "image": "https://gtacars.net/images/b7646e7aff5766c56487b438c3a45e39"
+
+    },
+    {
+      "id": "vigilante",
+      "name": "Grotti Vigilante",
+      "category": "Warstock",
+      "type": "Super (Weaponized)",
+      "price": 3750000,
+      "feature": "Бэтмобиль с реактивным ускорителем и мощными ракетами.",
+      "image": "https://i.ytimg.com/vi/pcttkIYJqvQ/maxresdefault.jpg"
+
+    },
+    {
+      "id": "italirsx",
+      "name": "Grotti Itali RSX",
+      "category": "Legendary Motorsport",
+      "type": "Sports",
+      "price": 3465000,
+      "feature": "Высокая цена оправдана топовой скоростью и внешним видом.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmX0wwLzBLCBqV-Di-36OOry7QSnfdGCs2GA&s"
+
+    },
+    {
+      "id": "bansi_hsw",
+      "name": "Bravado Banshee (HSW)",
+      "category": "Legendary Motorsport",
+      "type": "Sports",
+      "price": 126000,
+      "feature": "Дешевая база, но после тюнинга HSW — это ракета.",
+      "image": "https://gtacars.net/images/e30d2898bb231649b2295e08a214cb6a"
+
+    },
+    {
+      "id": "omnis_e_gt",
+      "name": "Obey Omnis e-GT",
+      "category": "Legendary Motorsport",
+      "type": "Sports (Electric)",
+      "price": 1795000,
+      "feature": "Тяжелый электрокар, который почти невозможно взорвать ракетами.",
+      "image": "https://i.redd.it/my-obey-omnis-e-gt-customised-v0-cvxoi02gx93a1.jpg?width=960&format=pjpg&auto=webp&s=263c13ed53a5529760b1cde9af3727ba95afe8aa"
+
+    },
+    {
+      "id": "avenger",
+      "name": "Mammoth Avenger",
+      "category": "Warstock",
+      "type": "Plane/Command Center",
+      "price": 3450000,
+      "feature": "Летающая база, выдерживающая колоссальный урон.",
+      "image": "https://sm.ign.com/t/ign_za/video/g/gta-online/gta-online-official-the-mammoth-avenger-trailer_jhf8.1280.jpg"
+
+    }
+  ]
+
